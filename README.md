@@ -16,4 +16,4 @@ AI Assistance and Reproducibility
 
 OpenAI's ChatGPT was used to assist with code development, experimental design, intepretation of results, and report writing. 
 
-The simulations and neural network training were performed using Google Colab. The linear oscillator notebook was reconstructed from the original implementation and has not been rerun to verify exact reproducibility due to Google Colab GPU usage limits. 
+The simulations and neural network training were performed using Google Colab. 
